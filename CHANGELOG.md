@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.3
+
+- Node 26 is now supported.
+- Fixed: the robot could play its locate sound a second time when Play Sound to Locate was stopped early
+  (Homebridge 2.6 tells the plugin about the stop). Thanks to @bwp91 for the report (#8).
+- Security: the plugin now requires a version of `ws` (part of the MQTT library) without a known memory
+  exhaustion flaw (GHSA-37g9-w4hg-h9qr). The plugin doesn't use WebSockets, so it wasn't exposed.
+
 ## 0.6.2
 
 ### Multiple maps (still in development)

@@ -54,7 +54,7 @@ This plugin is not made by Narwal. It controls the robot through Narwal's cloud,
 
 You need:
 
-- Homebridge 2.4 or newer, with Node.js 22 or newer
+- Homebridge 2.4 or newer, with Node.js 22, 24 or 26
 - an Apple Home hub: a HomePod or an Apple TV
 - the email address and password you use in the Narwal app
 

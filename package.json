@@ -1,7 +1,7 @@
 {
   "name": "homebridge-narwal-freo",
   "displayName": "Narwal Freo",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "The original Narwal Freo as a native Matter robot vacuum in Apple Home, with optional cleaning and consumable sensors (unofficial, Narwal cloud)",
   "type": "module",
   "main": "index.js",
@@ -29,12 +29,13 @@
     "robot vacuum"
   ],
   "engines": {
-    "node": "^22.0.0 || ^24.0.0",
+    "node": "^22.0.0 || ^24.0.0 || ^26.0.0",
     "homebridge": "^2.4.0"
   },
   "dependencies": {
     "mqtt": "5.16.0",
-    "@homebridge/plugin-ui-utils": "^2.2.6"
+    "@homebridge/plugin-ui-utils": "^2.2.6",
+    "ws": "^8.23.0"
   },
   "homebridge-security-hold": {
     "client": true
